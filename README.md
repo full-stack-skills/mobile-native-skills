@@ -42,8 +42,8 @@ npx skills add full-stack-skills/mobile-native-skills --skill <skill-name>
 
 | Skill | Description |
 |-------|-------------|
-| `android-kotlin` | Provides comprehensive guidance for Android development with Kotlin including activities, fragments, views, lifecycle... |
-| `ios-swift` | Provides comprehensive guidance for iOS development with Swift including view controllers, views, navigation, lifecyc... |
+| `kotlin-android` | Provides comprehensive guidance for Android development with Kotlin including activities, fragments, views, lifecycle... |
+| `swift-ios` | Provides comprehensive guidance for iOS development with Swift including view controllers, views, navigation, lifecyc... |
 
 ## 🤖 Supported Agents
 

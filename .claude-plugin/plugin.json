@@ -10,7 +10,7 @@
   "repository": "https://github.com/full-stack-skills/mobile-native-skills",
   "source": "./",
   "skills": [
-    "./skills/android-kotlin",
-    "./skills/ios-swift"
+    "./skills/kotlin-android",
+    "./skills/swift-ios"
   ]
 }

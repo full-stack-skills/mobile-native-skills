@@ -23,7 +23,7 @@
 | **仓库** | [github.com/Dimillian/Skills](https://github.com/Dimillian/Skills) |
 | **性质** | 个人 Codex 技能 |
 | **整合价值** | 若含 SwiftUI/iOS、独立开发者工作流，可补充本仓库 **mobile-native-skills** 之上层模式 |
-| **风险** | 与本仓库 **ios-swift** 等可能重叠；需 diff 后迁入 |
+| **风险** | 与本仓库 **swift-ios** 等可能重叠；需 diff 后迁入 |
 | **建议优先级** | **低～中**：先文档外链，确认社区需求后再选 1～2 个技能试点 |
 
 ---

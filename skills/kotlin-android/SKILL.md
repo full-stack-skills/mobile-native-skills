@@ -1,29 +1,29 @@
 ---
-name: ios-swift
-description: Provides comprehensive guidance for iOS development with Swift including view controllers, views, navigation, lifecycle, and iOS app development. Use when the user asks about iOS Swift, needs to create iOS applications, implement iOS components, or work with Swift in iOS.
+name: kotlin-android
+description: Provides comprehensive guidance for Android development with Kotlin including activities, fragments, views, lifecycle, navigation, and Android app development. Use when the user asks about Android Kotlin, needs to create Android applications, implement Android components, or work with Kotlin in Android.
 license: Complete terms in LICENSE.txt
 ---
 
 ## When to use this skill
 
 Use this skill whenever the user wants to:
-- 用 Swift 开发 iOS 应用、SwiftUI 或 UIKit、系统框架与上架
-- 配置 Xcode 项目、签名、Capabilities 与 TestFlight
+- 用 Kotlin 开发 Android 应用、Activity/Fragment、Jetpack 与 UI
+- 配置 Gradle、依赖、构建变体与发布
 
 ## How to use this skill
 
-1. **项目**：Xcode、SwiftUI 或 UIKit；Model-View、Combine/async；导航与生命周期。
-2. **系统**：URLSession、UserDefaults、Core Data；权限与后台。
-3. **参考**：https://developer.apple.com/documentation/swift
+1. **项目**：Android Studio、Kotlin DSL；Activity、Fragment、ViewModel、LiveData/Flow。
+2. **UI**：ViewBinding/Compose、布局、主题；导航与权限。
+3. **参考**：https://developer.android.com/kotlin
 
 ## Best Practices
 
-- 主线程与 UI；内存与循环引用（weak）。
-- 权限与隐私描述；上架前 TestFlight 与审核指南。
+- 生命周期与状态保存；后台与省电。
+- 依赖注入与测试；ProGuard 与安全。
 
 ## Keywords
 
-iOS, Swift, SwiftUI, UIKit
+android, Kotlin, Jetpack, 移动端
 
 ## 能力边界
 
